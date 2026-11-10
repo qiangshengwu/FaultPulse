@@ -1,0 +1,3 @@
+# 运行期依赖（旧文件里的 requests / cryptography / pandas 在运行期未被使用，已移除）
+numpy>=1.24
+scipy>=1.10
